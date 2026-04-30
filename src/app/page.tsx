@@ -10,7 +10,7 @@ export default function Home() {
         </p>
         <div className="mt-10 flex gap-4 justify-center">
           <button className="px-6 py-3 md:px-10 md:py-4 bg-white text-blue-600 rounded-full font-bold text-lg shadow-lg hover:bg-blue-50 transition-all transform hover:scale-105">
-             هون صارت يا لعيييييييب
+              صارت يا 
           </button>
         </div>
       </div>
